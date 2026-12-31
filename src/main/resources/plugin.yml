@@ -1,0 +1,42 @@
+name: SurvivalEssentials
+version: 1.0.0
+main: com.enderdevelopment.plugin.Main
+api-version: "1.21"
+author: EnderDevelopment
+description: Practical essentials for a friendly survival server.
+commands:
+  spawn:
+    description: Teleport to the server spawn.
+    usage: /spawn
+  setspawn:
+    description: Set the server spawn.
+    usage: /setspawn
+    permission: survival.setspawn
+  sethome:
+    description: Save your current location as home.
+    usage: /sethome
+  home:
+    description: Teleport to your home.
+    usage: /home
+  delhome:
+    description: Remove your home.
+    usage: /delhome
+  rtp:
+    description: Teleport to a random safe location.
+    usage: /rtp
+  balance:
+    description: Check your balance.
+    usage: /balance [player]
+  pay:
+    description: Pay another player.
+    usage: /pay <player> <amount>
+  shop:
+    description: Open the server shop.
+    usage: /shop
+permissions:
+  survival.balance.others:
+    description: Allows checking other players' balances.
+    default: op
+  survival.setspawn:
+    description: Allows setting the server spawn.
+    default: op
